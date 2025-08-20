@@ -1,0 +1,13 @@
+﻿{
+  "Name": "4.0 out of 5 stars",
+  "Type": "Element",
+  "Id": "9bDjTSTSOki0_dk9zRM3OA",
+  "Reference": "zTsgwlmFbEaE24swxv63BQ/9bDjTSTSOki0_dk9zRM3OA",
+  "ParentRef": "zTsgwlmFbEaE24swxv63BQ/3CvIAwdqh06mZATj25UOYg",
+  "Created": "2025-08-19T15:31:07.2235283Z",
+  "Updated": "2025-08-19T15:31:07.2235283Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

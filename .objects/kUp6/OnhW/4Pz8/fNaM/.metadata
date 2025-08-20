@@ -1,0 +1,13 @@
+﻿{
+  "Name": "No featured offers avai…",
+  "Type": "Element",
+  "Id": "fNaMTA3tnEOFEXMOTov_CQ",
+  "Reference": "zTsgwlmFbEaE24swxv63BQ/fNaMTA3tnEOFEXMOTov_CQ",
+  "ParentRef": "zTsgwlmFbEaE24swxv63BQ/4Pz8Fg_P5UCIlMSiUGiVwg",
+  "Created": "2025-08-11T13:41:37.6696145Z",
+  "Updated": "2025-08-11T13:41:37.6696145Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

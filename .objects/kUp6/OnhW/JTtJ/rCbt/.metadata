@@ -1,0 +1,13 @@
+﻿{
+  "Name": "boAtRockerz 550 Over-Ea…",
+  "Type": "Element",
+  "Id": "rCbtlpGE8EiLmpuDlzgxZw",
+  "Reference": "zTsgwlmFbEaE24swxv63BQ/rCbtlpGE8EiLmpuDlzgxZw",
+  "ParentRef": "zTsgwlmFbEaE24swxv63BQ/JTtJnK_XxEqY9WV2Z2X3cg",
+  "Created": "2025-08-11T13:30:04.0789823Z",
+  "Updated": "2025-08-11T13:30:04.0789823Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

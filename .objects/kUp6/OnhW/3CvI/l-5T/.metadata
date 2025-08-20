@@ -1,0 +1,14 @@
+﻿{
+  "Name": "$24.99",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "l-5TB07FVkS_JDVBLQ7lkw",
+  "Reference": "zTsgwlmFbEaE24swxv63BQ/l-5TB07FVkS_JDVBLQ7lkw",
+  "ParentRef": "zTsgwlmFbEaE24swxv63BQ/3CvIAwdqh06mZATj25UOYg",
+  "Created": "2025-08-19T15:31:56.744239Z",
+  "Updated": "2025-08-19T15:31:56.744239Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="swM610q_xEeP5f-5i60fzg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="amazon.com" CVScreenId="b7c31274-8c18-42b0-868c-7422b8b7fade" CvElementArea="344, 168, 1007, 53" CvType="InputBox" DesignTimeRectangle="364, 171, 980, 47" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='twotabsearchtextbox' tag='INPUT' type='text' class='nav-input nav-progressive-attribute' placeholder='Search Amazon' aaname='Search Amazon' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="82dccb88-07f2-43e6-8118-ac8967203532" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Amazon.com. Spend less. Smile more.' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b7c31274-8c18-42b0-868c-7422b8b7fade" CvTextArea="205, 177, 65, 14" CvTextArgument="Deliver to" CvType="Text" DesignTimeRectangle="207, 176, 63, 17" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='glow-ingress-line1' tag='SPAN' type='' class='nav-line-1 nav-progressive-content' aaname='                    Deliver to                 ' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Deliver to' /&gt;" Guid="e181b4ce-992a-4b52-9880-1bbf111b59a0" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="a5a3b9ad897a033bc866b58168a8e263.png" xmlns="">0UYD4_89jo02Njs10EI_niQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

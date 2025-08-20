@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="rTnf730VP0Ct06SGPCXChg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="amazon.com/s" CVScreenId="114a249c-ea35-4525-8a71-48e384605b00" CvType="AnyWordGroup" DesignTimeRectangle="661, 681, 55, 22" ElementType="Text" FullSelectorArgument="&lt;webctrl class='a-color-base' tag='SPAN' /&gt;" Guid="e9e6d020-2d5f-4a90-8479-03d46c90ebb3" ScopeSelectorArgument="&lt;html app='msedge.exe' htmlwindowname='atd-param-exclusion-strategy' title='Amazon.com : Boat rockers headphone' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="c35663f73b31e965239b1c031422a264.png" xmlns="">0tXa_dGZRSEagBPnlSZyE5g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

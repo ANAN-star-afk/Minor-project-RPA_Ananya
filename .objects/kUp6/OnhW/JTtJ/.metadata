@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Amazon.com  boat rockers 450",
+  "Type": "Screen",
+  "Id": "JTtJnK_XxEqY9WV2Z2X3cg",
+  "Reference": "zTsgwlmFbEaE24swxv63BQ/JTtJnK_XxEqY9WV2Z2X3cg",
+  "ParentRef": "zTsgwlmFbEaE24swxv63BQ/OnhWtVY8U0y-Mmkqczm-dA",
+  "Created": "2025-08-11T13:28:14.294892Z",
+  "Updated": "2025-08-11T13:28:14.294892Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-PVteXqxIkKfc-ZKj50Uqg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="amazon.com/boAt-Rockerz-550-Headphones-Microphone/dp/B08R7L77T7/ref=sr_1_5" CVScreenId="8e8381c5-7e55-4e87-9b84-4a15ee0b5b44" CvElementArea="834, 598, 25, 22" CvType="ArrowButton" DesignTimeRectangle="837, 598, 20, 20" FullSelectorArgument="&lt;webctrl isleaf='1' parentid='acrPopover' tag='I' /&gt;" Guid="e3764a37-baa8-463b-b218-0af12186b12a" ScopeSelectorArgument="&lt;html app='msedge.exe' htmlwindowname='atd-param-exclusion-strategy' title='Amazon.com: boAt Rockerz 550 Over-Ear Bluetooth Headphones with up to 20 Hours Playback, 50 mm Driver, Soft Padded Ear Pads and Physical Noise Isolation without Microphone (Army Green) : Electronics' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="703, 598, 286, 22" FuzzySelectorArgument="&lt;webctrl id='averageCustomerReviews' tag='DIV' type='' class='' aaname='                                                                             ' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='4.0 &amp;#xA;4.0 out of 5 stars&amp;#xA;    8,163 ratings' /&gt;" Guid="38610210-fb2c-403a-ad03-1d4525b7a251" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="fdfc6cb2e0d115cee04ca482bc343ccf.png" xmlns="">0I1TLw_dGJ0-ZMUHM-zDvvA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

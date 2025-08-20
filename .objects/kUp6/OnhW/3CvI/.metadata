@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Amazon.com. Spend less. Smile more.",
+  "Type": "Screen",
+  "Id": "3CvIAwdqh06mZATj25UOYg",
+  "Reference": "zTsgwlmFbEaE24swxv63BQ/3CvIAwdqh06mZATj25UOYg",
+  "ParentRef": "zTsgwlmFbEaE24swxv63BQ/OnhWtVY8U0y-Mmkqczm-dA",
+  "Created": "2025-08-11T13:13:13.7190717Z",
+  "Updated": "2025-08-11T13:13:13.7190717Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

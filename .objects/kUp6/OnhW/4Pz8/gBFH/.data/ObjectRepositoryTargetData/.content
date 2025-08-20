@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="gzWqAZoGp02ga22abnwOtw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="amazon.com/boAt-Rockerz-550-Headphones-Microphone/dp/B08R7L77T7/ref=sr_1_5" DesignTimeRectangle="703, 440, 286, 22" FullSelectorArgument="&lt;webctrl id='averageCustomerReviews' tag='DIV' /&gt;" Guid="96e42ebd-a26f-4b64-9aac-b3bd798b04a1" ScopeSelectorArgument="&lt;html app='msedge.exe' htmlwindowname='atd-param-exclusion-strategy' title='Amazon.com: boAt Rockerz 550 Over-Ear Bluetooth Headphones with up to 20 Hours Playback, 50 mm Driver, Soft Padded Ear Pads and Physical Noise Isolation without Microphone (Army Green) : Electronics' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="4d353cfcb811859028969914931d8747.png" xmlns="">04AYJnq9dSkuAeMpkoxXHPQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

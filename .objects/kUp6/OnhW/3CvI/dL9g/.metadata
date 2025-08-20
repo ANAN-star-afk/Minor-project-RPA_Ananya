@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Deliver to",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "dL9gbP4qAUOGWW0igP2J3A",
+  "Reference": "zTsgwlmFbEaE24swxv63BQ/dL9gbP4qAUOGWW0igP2J3A",
+  "ParentRef": "zTsgwlmFbEaE24swxv63BQ/3CvIAwdqh06mZATj25UOYg",
+  "Created": "2025-08-11T13:22:39.897863Z",
+  "Updated": "2025-08-11T13:22:39.897863Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
